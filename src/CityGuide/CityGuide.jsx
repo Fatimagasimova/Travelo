@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { format } from "date-fns";
-// import AmadeusCitySearch from "../CityFlight/AmadeusCitySearch";
+import AmadeusCitySearch from "../CityFlight/AmadeusCitySearch";
 import "./CityGuide.css";
 import StarRating from "../StarRating/StarRating";
 
@@ -15,7 +15,7 @@ export default function CityGuidePage() {
     if (cityData) {
       setSelectedCity(JSON.parse(cityData));
     } else {
-      navigate("/wellgo/explore");
+      navigate("/travelo/explore");
     }
   }, [navigate]);
 
@@ -35,11 +35,11 @@ export default function CityGuidePage() {
 
   const handlePlan = (cityName) => {
     localStorage.setItem("selectedCity", cityName);
-    navigate("/wellgo/planner");
+    navigate("/travelo/planner");
   };
 
   const handleBack = () => {
-    navigate("/wellgo/explore");
+    navigate("/travelo/explore");
   };
 
   const loggedInUserString = localStorage.getItem("loggedInUser") || "";
@@ -231,13 +231,13 @@ export default function CityGuidePage() {
         </div>
       </div>
 
-      {/* <div className="flight-search-section">
+      <div className="flight-search-section">
         <h2>Find Flights to {selectedCity.name}</h2>
         <AmadeusCitySearch
           destinationCityCode={iataCode}
           destinationCityName={selectedCity.name}
         />
-      </div> */}
+      </div> 
 
 
       <div className="city-review-section">

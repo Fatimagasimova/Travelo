@@ -21,6 +21,10 @@
   text-decoration: none !important;
 }
 
+.navbar-place img {
+  height: 20vh;
+}
+
 
 .navbar-links {
   display: flex;

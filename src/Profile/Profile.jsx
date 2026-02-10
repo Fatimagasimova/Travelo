@@ -18,7 +18,7 @@ export default function Profile({ loggedInUser, onLogout }) {
 
   useEffect(() => {
     if (!loggedInUser) {
-      navigate("/wellgo/login");
+      navigate("/travelo/login");
       return;
     }
 
@@ -56,7 +56,7 @@ export default function Profile({ loggedInUser, onLogout }) {
 
   const handleLogout = () => {
     onLogout();
-    navigate("/wellgo/login");
+    navigate("/travelo/login");
   };
 
   const handleEditChange = (e) => {
@@ -151,7 +151,7 @@ export default function Profile({ loggedInUser, onLogout }) {
         <div className="card-reviewgrid">
           {userReviews.length > 0 ? (
             userReviews.map((review, index) => (
-              <div key={index} className="review-cardd">
+              <div key={index} className="review-card">
                 <p className="reviews-name">{review.name}</p>
                 <h5 className="reviews-username">{review.username}  <span> {review.rate} ⭐</span></h5>
                 <p className="review-infos">{review.review}</p>

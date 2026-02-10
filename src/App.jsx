@@ -45,24 +45,24 @@ function App() {
   return (
       <Router>
 <Navbar loggedInUser={loggedInUser} onLogout={handleLogout} />      <Routes>
-        <Route path="/wellgo" element={<Home />} />
-        <Route path="/wellgo/explore" element={<Explore />} />
-        <Route path="/wellgo/cityguide/:name" element={<CityGuide />} />
-        <Route path="/wellgo/planner" element={<Planner markers={markers} setMarkers={setMarkers} />} />
-        <Route path="/wellgo/map" element={<Map markers={markers} />} />
-        <Route path="/wellgo/cityguide" element={<CityGuide />} />
-        <Route path="/wellgo/reviews" element={<Reviews />}  />
+        <Route path="/travelo" element={<Home />} />
+        <Route path="/travelo/explore" element={<Explore />} />
+        <Route path="/travelo/cityguide/:name" element={<CityGuide />} />
+        <Route path="/travelo/planner" element={<Planner markers={markers} setMarkers={setMarkers} />} />
+        <Route path="/travelo/map" element={<Map markers={markers} />} />
+        <Route path="/travelo/cityguide" element={<CityGuide />} />
+        <Route path="/travelo/reviews" element={<Reviews />}  />
         
 
 <Route
-          path="/wellgo/login"
+          path="/travelo/login"
           element={<Login onLogin={handleLogin} />}
         />
         <Route
-          path="/wellgo/profile"
+          path="/travelo/profile"
           element={<Profile loggedInUser={loggedInUser} onLogout={handleLogout} />}
         /> 
-        <Route path="*" element={<Navigate to="/wellgo" />} />   
+        <Route path="*" element={<Navigate to="/travelo" />} />   
       </Routes>
       
     </Router>

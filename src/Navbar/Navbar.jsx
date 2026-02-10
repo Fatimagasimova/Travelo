@@ -24,29 +24,28 @@ export default function Navbar({ loggedInUser, onLogout }) {
       <nav className="navbar">
         <div className="navbar-left">
           <Link to="/" className="navbar-place" onClick={closeMenu}>
-            {/* <img src={logo} alt="logo" /> */}
-            WellGo
+            <img src={logo} alt="logo" />
           </Link>
     
         </div>
 
         <div className={`navbar-links ${menuOpen ? "active" : ""}`}>
-          {["/wellgo/", "/wellgo/explore", "/wellgo/planner", "/wellgo/map", "/wellgo/reviews"].map((path, index) => (
+          {["/travelo/", "/travelo/explore", "/travelo/planner", "/travelo/map", "/travelo/reviews"].map((path, index) => (
             <NavLink
               key={index}
               to={path}
-              end={path === "/wellgo/"}
+              end={path === "/travelo/"}
               className={({ isActive }) =>
                 `navlink-style ${isActive ? "active-link" : ""}`
               }
               onClick={closeMenu}
             >
               {{
-                "/wellgo/": "Home",
-                "/wellgo/explore": "Explore",
-                "/wellgo/planner": "Journey",
-                "/wellgo/map": "Map",
-                "/wellgo/reviews": "Reviews",
+                "/travelo/": "Home",
+                "/travelo/explore": "Explore",
+                "/travelo/planner": "Journey",
+                "/travelo/map": "Map",
+                "/travelo/reviews": "Reviews",
               }[path]}
             </NavLink>
           ))}
@@ -56,7 +55,7 @@ export default function Navbar({ loggedInUser, onLogout }) {
           {loggedInUser ? (
             <>
               <NavLink
-                to="/wellgo/profile"
+                to="/travelo/profile"
                 className={({ isActive }) =>
                   `profile-icon ${isActive ? "active-link" : ""}`
                 }
@@ -74,7 +73,7 @@ export default function Navbar({ loggedInUser, onLogout }) {
             </>
           ) : (
             <NavLink
-              to="/wellgo/login"
+              to="/travelo/login"
               className={({ isActive }) =>
                 `navlink-style ${isActive ? "active-link" : ""}`
               }

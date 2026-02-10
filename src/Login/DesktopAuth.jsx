@@ -70,7 +70,7 @@ export default function DesktopAuth({ onLogin }) {  // <- burada əlavə et
     localStorage.setItem("loggedInUser", JSON.stringify(newUser)); 
     onLogin(newUser); 
     alert("Registration successful!");
-    navigate("/wellgo/profile");
+    navigate("/travelo/profile");
     setRegisterData({ username: "", email: "", password: "" });
   };
 
@@ -91,7 +91,7 @@ export default function DesktopAuth({ onLogin }) {  // <- burada əlavə et
       alert(`Welcome back, ${user.username}!`);
       localStorage.setItem("loggedInUser", JSON.stringify(user)); // ƏLAVƏ ET
       onLogin(user);  // burada artıq onLogin var və işləyəcək
-      navigate("/wellgo/profile");
+      navigate("/travelo/profile");
     } else {
       alert("Invalid username or password.");
     }

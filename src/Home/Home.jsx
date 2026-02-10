@@ -39,7 +39,7 @@ export default function Home() {
       <section className="explore">
         <hr />
         <h1>Discover Your Next Adventure</h1>
-        <p>Plan, explore and share your journeys around the world with WellGo.</p>
+        <p>Plan, explore and share your journeys around the world with travelo.</p>
 
         <h2>Popular Destinations</h2>
         <div className="destinations">
@@ -55,7 +55,7 @@ export default function Home() {
             </div>
           ))}
         </div>
-        <Link to = "/wellgo/explore" className="btn">Start Exploring</Link>
+        <Link to = "/travelo/explore" className="btn">Start Exploring</Link>
       </section>
 
       <section className="planner">
@@ -76,14 +76,14 @@ export default function Home() {
             <p>Get suggestions for top attractions, restaurants, and hidden gems.</p>
           </div>
         </div>
-        <Link to = "/wellgo/planner" className="btn-secondary">Plan Your Trip</Link>
+        <Link to = "/travelo/planner" className="btn-secondary">Plan Your Trip</Link>
       </section>
 
       <section className="testimonials">
         <h2>What Our Travelers Say</h2>
         <div className="reviews">
           <div className="review-card">
-            <p>"WellGo made planning my vacation so simple and fun!"</p>
+            <p>"travelo made planning my vacation so simple and fun!"</p>
             <h4>— John</h4>
           </div>
           <div className="review-card">
@@ -99,14 +99,14 @@ export default function Home() {
             <h4>— Drew</h4>
           </div>
           <div className="review-card">
-            <p>"WellGo helped me find hidden gems in every city I visited. Highly recommended!"</p>
+            <p>"travelo helped me find hidden gems in every city I visited. Highly recommended!"</p>
             <h4>— Kate</h4>
           </div>
         </div>
       </section>
 
       <footer className="footer">
-        <p>© 2026 WellGo. All rights reserved.</p>
+        <p>© 2026 travelo. All rights reserved.</p>
         <nav>
           <Link to="/about">About Us</Link> | <Link to="/contact">Contact</Link> | <Link to="/privacy">Privacy Policy</Link>
         </nav>
